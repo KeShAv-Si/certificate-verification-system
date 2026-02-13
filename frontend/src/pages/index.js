@@ -1,0 +1,9 @@
+export { default as Home } from './Home';
+export { default as Login } from './Login';
+export { default as Dashboard } from './Dashboard';
+export { default as UploadCertificates } from './UploadCertificates';
+export { default as CreateCertificate } from './CreateCertificate';
+export { default as CertificateList } from './CertificateList';
+export { default as VerifyCertificate } from './VerifyCertificate';
+export { default as CertificateDetails } from './CertificateDetails';
+export { default as NotFound } from './NotFound';

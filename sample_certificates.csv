@@ -1,0 +1,11 @@
+certificateId,studentName,email,internshipDomain,startDate,endDate
+CERT-2024-001,John Smith,john.smith@example.com,Web Development,2024-01-15,2024-04-15
+CERT-2024-002,Jane Doe,jane.doe@example.com,Data Science,2024-02-01,2024-05-01
+CERT-2024-003,Michael Johnson,michael.j@example.com,Mobile Development,2024-01-20,2024-03-20
+CERT-2024-004,Emily Williams,emily.w@example.com,Machine Learning,2024-03-01,2024-06-01
+CERT-2024-005,David Brown,david.b@example.com,Cloud Computing,2024-02-15,2024-05-15
+,Sarah Davis,sarah.d@example.com,UI/UX Design,2024-01-10,2024-04-10
+,Robert Wilson,robert.w@example.com,Cyber Security,2024-03-15,2024-06-15
+,Jennifer Garcia,jennifer.g@example.com,DevOps,2024-02-20,2024-05-20
+,Christopher Lee,chris.l@example.com,Full Stack Development,2024-01-25,2024-04-25
+,Amanda Martinez,amanda.m@example.com,Digital Marketing,2024-03-01,2024-05-31

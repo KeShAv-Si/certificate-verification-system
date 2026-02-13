@@ -1,0 +1,34 @@
+# ============================================================
+# Render Blueprint Configuration
+# ============================================================
+# This file allows one-click deployment to Render
+# Deploy: https://render.com/deploy?repo=your-repo-url
+
+services:
+  # Backend API Service
+  - type: web
+    name: certificate-verification-api
+    env: node
+    region: oregon  # or singapore, frankfurt, etc.
+    plan: free      # or starter, standard, etc.
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false  # Must be set manually
+      - key: JWT_SECRET
+        generateValue: true  # Auto-generate secure secret
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: FRONTEND_URL
+        sync: false  # Must be set after frontend deployment
+      - key: ADMIN_EMAIL
+        value: admin@example.com
+      - key: ADMIN_PASSWORD
+        sync: false  # Must be set manually
+      - key: ADMIN_NAME
+        value: System Administrator
