@@ -238,14 +238,12 @@ For bulk upload, use the following column headers:
 ### Home Page
 Modern landing page with hero section and features overview.
 
+![Home Page](screenshots/home.png)
+
 ### Admin Dashboard
 Statistics cards, recent certificates, and domain distribution.
 
-### Certificate Verification
-Public page for verifying certificate authenticity.
-
-### Certificate Details
-Detailed view with download option and QR code.
+![Admin Dashboard](screenshots/dashboard.png)
 
 ## 🔐 Admin Login Credentials
 
